@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AndroidIV</string>
+    <string name="shizuku_permission_rationale">AndroidIV uses Shizuku to read and write game files such as Android/data with shell privileges.</string>
+    <string name="keys_warning">AndroidIV does not ship GTA V encryption keys. Import the key files exported from a game copy you own.</string>
+</resources>

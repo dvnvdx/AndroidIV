@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="@color/launcher_background"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Archive stack -->
+    <path
+        android:fillColor="#FFF5A623"
+        android:pathData="M24,30h60v10h-60z" />
+    <path
+        android:fillColor="#FFE08A12"
+        android:pathData="M24,45h60v10h-60z" />
+    <path
+        android:fillColor="#FFC57408"
+        android:pathData="M24,60h60v10h-60z" />
+
+    <!-- Motion slash -->
+    <path
+        android:fillColor="#FFEAF1F8"
+        android:pathData="M64,20h10l-18,68h-10z" />
+</vector>
